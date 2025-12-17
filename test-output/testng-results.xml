@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[onStart]]>
+    </line>
+    <line>
+      <![CDATA[tc_001is onTestStart]]>
+    </line>
+    <line>
+      <![CDATA[tc_002is onTestStart]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-16T16:44:36 IST" name="Default suite" finished-at="2025-12-16T16:44:51 IST" duration-ms="14960">
+    <groups>
+    </groups>
+    <test started-at="2025-12-16T16:44:36 IST" name="Default test" finished-at="2025-12-16T16:44:51 IST" duration-ms="14960">
+      <class name="Functional.LoginModule">
+        <test-method is-config="true" signature="precondition()[pri:0, instance:Functional.LoginModule@408d971b]" started-at="2025-12-16T16:44:36 IST" name="precondition" finished-at="2025-12-16T16:44:42 IST" duration-ms="6071" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- precondition -->
+        <test-method signature="tc_001()[pri:0, instance:Functional.LoginModule@408d971b]" started-at="2025-12-16T16:44:42 IST" name="tc_001" finished-at="2025-12-16T16:44:43 IST" duration-ms="1412" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[tc_001is onTestStart]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tc_001 -->
+        <test-method is-config="true" signature="postCondition()[pri:0, instance:Functional.LoginModule@408d971b]" started-at="2025-12-16T16:44:43 IST" name="postCondition" finished-at="2025-12-16T16:44:43 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postCondition -->
+        <test-method is-config="true" signature="precondition()[pri:0, instance:Functional.LoginModule@408d971b]" started-at="2025-12-16T16:44:43 IST" name="precondition" finished-at="2025-12-16T16:44:48 IST" duration-ms="4912" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- precondition -->
+        <test-method signature="tc_002()[pri:0, instance:Functional.LoginModule@408d971b]" started-at="2025-12-16T16:44:48 IST" name="tc_002" finished-at="2025-12-16T16:44:50 IST" duration-ms="2265" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[tc_002is onTestStart]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tc_002 -->
+        <test-method is-config="true" signature="postCondition()[pri:0, instance:Functional.LoginModule@408d971b]" started-at="2025-12-16T16:44:51 IST" name="postCondition" finished-at="2025-12-16T16:44:51 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postCondition -->
+      </class> <!-- Functional.LoginModule -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
